@@ -31,7 +31,7 @@ Scriu mult cod în R, iar uneori rulează.
 
 ## Recent
 
-- [High-stakes oral examinations and grade inflation: Evidence from a national cohort of Romanian psychology graduates](https://doi.org/10.35542/osf.io/rftgw_v2). Preprint, 2026.
+- [The purpose of a system is what it does: Grade inflation through high-stakes oral examinations in two national cohorts of Romanian psychology graduates](https://doi.org/10.31234/osf.io/u9y3a_v1). Preprint, 2026.
 - [Teachers' professional identity patterns in the stream of changes](https://doi.org/10.1080/01443410.2025.2609788). *Educational Psychology*, 2026.
 - [A Bayesian regression analysis of the effects of narcissism on group performance](https://doi.org/10.1027/1866-5888/a000324). *Journal of Personnel Psychology*, 2023.
 
