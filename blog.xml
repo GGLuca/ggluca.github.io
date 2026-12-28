@@ -9,8 +9,344 @@
 <link>https://ggluca.ro/blog.html</link>
 <atom:link href="https://ggluca.ro/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.11.9</generator>
-<lastBuildDate>Sat, 17 Oct 2026 21:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Sun, 27 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Coordonarea motrică a copiilor din Europa</title>
+  <link>https://ggluca.ro/posts/2026_12_ktk_europa/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<style>
+.small-refs { font-size: 0.8em; line-height: 1.35; }
+.small-refs .csl-entry { margin-bottom: 0.6em; }
+</style>
+<section id="introducere" class="level2">
+<h2 class="anchored" data-anchor-id="introducere">Introducere</h2>
+<p>Unul dintre cele mai folosite teste pentru măsurarea motricității timpurii este <em>Körperkoordinationstest für Kinder</em> (KTK) provenit de pe lineația <em>Sportpedagogik</em>-ului german din anii 70 <span class="citation" data-cites="s01">(Kiphard &amp; Schilling, 1974)</span>. Pentru că e vechi de aproape 50 de ani, și e folosit peste tot în Europa, m-am întrebat cum arată valorile publicate dacă le pun pe toate pe o hartă? Adică o hartă a capacității motrice a copiilor europeni.</p>
+</section>
+<section id="înainte-de-toate-ce-este-ktk-ul" class="level2">
+<h2 class="anchored" data-anchor-id="înainte-de-toate-ce-este-ktk-ul">Înainte de toate, ce este KTK-ul</h2>
+<p><em>Körperkoordinationstest für Kinder</em>, adică „Test de coordonare a corpului pentru copii” evaluează dimensiunea de mișcare denumită control corporal general și este un test de tip standard în diagnosticul motricității. La noi în țară poate fi achiziționat de la <a href="https://testcentral.ro/test/the-body-coordination-test-for-children">TestCentral</a>. Pe scurt, testul are patru subteste, sau probe. Am și găsit un <a href="https://www.youtube.com/watch?v=sV2HDz6BAUc">filmuleț pe youtube</a> care demonstrează testul.</p>
+<ul>
+<li>mers cu spatele pe trei bârne, din ce în ce mai înguste;</li>
+<li>sărituri într-un picior peste plăci de burete, tot mai ridicate ca înălțime;</li>
+<li>sărituri laterale peste o șipcă, cât mai multe sărituri în 15 secunde;</li>
+<li>deplasare laterală cu două plăcuțe de lemn.</li>
+</ul>
+<p>Așa cum ne așteptam, scorurile brute nu spun mare lucru singure, pentru că un copil de 10 ani sare oricum mai mult decât unul de 6 și de aceea se transformă, cu tabelele de norme din manual, într-un coeficient motric, pe scurt MQ care e gândit ca un IQ motric, unde 100 este media copiilor de aceeași vârstă din eșantionul de normare, iar abaterea standard este 15. So far so good.</p>
+<p>Fiindcă e foarte greu de făcut și în general nu există resurse, eșantionul de normare al KTK înseamnă în continuare copii din Germania de Vest de la începutul anilor ’70, când a fost făcut testul, iar ediția din 2007 a manualului păstrează aceleași tabele. Așa că un scor de „100” înseamnă și acum copilul vest-german mediu de acum 50 de ani, și orice comparație ulterioară se face cu el.</p>
+</section>
+<section id="ce-e-pe-hartă" class="level2">
+<h2 class="anchored" data-anchor-id="ce-e-pe-hartă">Ce e pe hartă…</h2>
+<p>Pe scurt, am căutat studii publicate cu KTK pe copii din Europa (articole, teze, rapoarte) și am găsit 83 de bucăți. Ce intră pe hartă le-am decis așa. Toate cele patru probe, un MQ mediu calculat, să fie copii din populația generală (nu doar sportivi, și fără eșantioane clinice) și așa am rămas cu 31 de eșantioane care apar pe hartă.</p>
+<p>În total sunt 33 de puncte cu localitățile de unde au fost colectate eșantioanele, 14 țări, și cam 59.000 de copii (mai mult de jumătate din Kids Aktiv, un proiect al casei de asigurări germane de lângă Heilbronn).</p>
+<div id="fig-harta" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Hartă a Europei cu 33 de puncte colorate după coeficientul motric mediu, de la verde-deschis pentru 75 la mov-închis pentru 105. Cele mai multe puncte au valori între 78 și 96. Valori de 100 sau mai mari apar doar în Finlanda (101), la Berna (105), într-un eșantion din Flandra (106), la Leipzig (109) și în zona Heilbronn (100, valoare convertită). Cele mai mici valori sunt în Kosovo și la Užice (75), Tirana (78), Madrid și Kovilj (79).">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harta-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="harta_ktk.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figura&nbsp;1: Valori ale coeficientului motric în Europa, copii între 5 și 13 ani. Fiecare punct este un eșantion publicat. Coeficientul motric (MQ) mediu (KTK4, comparat cu normele din 1974). Mărimea punctului crește cu numărul de copii din eșantion. Eșantioanele din mai multe localități sunt puse într-un loc central (de ex. Portugalia 2003–09 la Viseu; Italia, 3 regiuni, la Roma). Vârste medii 5,8–13 ani. Romburi și *, MQ calculat din mediile brute publicate ale probelor, cu tabelele de norme din 1974 (abatere de ~2 puncte la validare). Cercuri goale, scorarea sau protocolul neclare. Kosovo, un studiu, 7 regiuni (MQ 72–79). Niciun eșantion nu este reprezentativ la nivel național."><img src="https://ggluca.ro/posts/2026_12_ktk_europa/harta_ktk.png" class="img-fluid figure-img" alt="Hartă a Europei cu 33 de puncte colorate după coeficientul motric mediu, de la verde-deschis pentru 75 la mov-închis pentru 105. Cele mai multe puncte au valori între 78 și 96. Valori de 100 sau mai mari apar doar în Finlanda (101), la Berna (105), într-un eșantion din Flandra (106), la Leipzig (109) și în zona Heilbronn (100, valoare convertită). Cele mai mici valori sunt în Kosovo și la Užice (75), Tirana (78), Madrid și Kovilj (79)."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harta-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: <strong>Valori ale coeficientului motric în Europa, copii între 5 și 13 ani.</strong> Fiecare punct este un eșantion publicat. Coeficientul motric (MQ) mediu (KTK4, comparat cu normele din 1974). Mărimea punctului crește cu numărul de copii din eșantion. Eșantioanele din mai multe localități sunt puse într-un loc central (de ex. Portugalia 2003–09 la Viseu; Italia, 3 regiuni, la Roma). Vârste medii 5,8–13 ani. Romburi și *, MQ calculat din mediile brute publicate ale probelor, cu tabelele de norme din 1974 (abatere de ~2 puncte la validare). Cercuri goale, scorarea sau protocolul neclare. Kosovo, un studiu, 7 regiuni (MQ 72–79). Niciun eșantion nu este reprezentativ la nivel național.
+</figcaption>
+</figure>
+</div>
+<script>
+// pop-up: open the high-res map instead of the page image
+document.querySelectorAll('a.lightbox[href$="harta_ktk.png"]').forEach(a => a.href = a.href.replace(/harta_ktk\.png$/, 'harta_ktk_mare.png'));
+</script>
+</section>
+<section id="pe-final" class="level2">
+<h2 class="anchored" data-anchor-id="pe-final">Pe final…</h2>
+<p>După cum vedeți, cele mai multe eșantioane publicate oferă valori sub norma germană din 1974 (Figura&nbsp;1) pt că din cele 31 de eșantioane cu MQ, 27 au media sub 100. Mediana este 90, iar valorile merg de la 75 în Kosovo <span class="citation" data-cites="s77">(Halilaj et al., 2025)</span> până la 109 la Leipzig <span class="citation" data-cites="s72">(Walther et al., 2009)</span>. Peste 100 mai sunt doar cei din Finlanda <span class="citation" data-cites="s64">(Mononen et al., 2025)</span>, eșantionul din Berna <span class="citation" data-cites="s71">(Egger et al., 2019)</span> și un eșantion din Flandra <span class="citation" data-cites="s07">(Bardid, De Meester, et al., 2016)</span>. Aș atrage totuși scurt atenția că din aceste date nu pot trage concluzia că „copiii de azi sunt cu 10 puncte mai slabi ca cei de pe vremuri”, ci mai degrabă că „eșantioanele pe care cineva le-a măsurat și le-a publicat stau, în majoritate, sub copilul vest-german mediu din 1974”. Indiferent, datele dau de gândit.</p>
+<p>Printre cele 83 de studii am găsit unul singur din România (yey) <span class="citation" data-cites="s56">(Sassu &amp; Mărcuș, 2023)</span>: 120 de preșcolari din trei grădinițe din centrul țării. Articolul ne dă doar suma scorurilor brute, fără MQ, așa că nu a putut intra pe hartă. Un eșantion românesc cu MQ publicat nu am găsit din păcate.</p>
+</section>
+<section id="date-și-surse" class="level2">
+<h2 class="anchored" data-anchor-id="date-și-surse">Date și surse</h2>
+<p>Toate datele sunt într-un fișier Excel, <a href="ktk_europa_date.xlsx">ktk_europa_date.xlsx</a>. Acolo găsiți cele 83 de studii, cele 33 de eșantioane de pe hartă, valorile extrase și conversiile.</p>
+<p>Referințele în format BibTeX: <a href="referinte.bib">referinte.bib</a>.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Toate cele 83 de studii găsite
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div id="refs" class="small-refs references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2">
+<div id="ref-s12" class="csl-entry">
+Ahnert, J. (2005). <em>Motorische Entwicklung vom Vorschul- bis ins frühe Erwachsenenalter – Einflussfaktoren und Prognostizierbarkeit</em> [Teză de doctorat]. Julius-Maximilians-Universität Würzburg.
+</div>
+<div id="ref-s13" class="csl-entry">
+Altfeld. (1998). <em>[Lucrare de diplomă (Diplomarbeit) nepublicată; valoare KTK citată în Bös, K., Worth, A., Opper, E., Oberger, J., &amp; Woll, A. (Ed.). (2009). Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland (Tab. 3). Nomos]</em>.
+</div>
+<div id="ref-s70" class="csl-entry">
+Antunes, A. M., Maia, J. A., Stasinopoulos, M. D., Gouveia, É. R., Thomis, M. A., Lefevre, J. A., Teixeira, A. Q., &amp; Freitas, D. L. (2015). Gross motor coordination and weight status of Portuguese children aged 6–14 years. <em>American Journal of Human Biology</em>, <em>27</em>(5), 681-689. <a href="https://doi.org/10.1002/ajhb.22715">https://doi.org/10.1002/ajhb.22715</a>
+</div>
+<div id="ref-s15" class="csl-entry">
+AOK Heilbronn. (2001). <em>[Date nepublicate; valoare KTK citată în Bös, K., Worth, A., Opper, E., Oberger, J., &amp; Woll, A. (Ed.). (2009). Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland (Tab. 3). Nomos]</em>.
+</div>
+<div id="ref-s07" class="csl-entry">
+Bardid, F., De Meester, A., Tallir, I., Cardon, G., Lenoir, M., &amp; Haerens, L. (2016). Configurations of actual and perceived motor competence among children: Associations with motivation for sports and global self-worth. <em>Human Movement Science</em>, <em>50</em>, 1-9. <a href="https://doi.org/10.1016/j.humov.2016.09.001">https://doi.org/10.1016/j.humov.2016.09.001</a>
+</div>
+<div id="ref-s06" class="csl-entry">
+Bardid, F., Huyben, F., Deconinck, F. J. A., De Martelaer, K., Seghers, J., &amp; Lenoir, M. (2016). Convergent and Divergent Validity Between the KTK and MOT 4-6 Motor Tests in Early Childhood. <em>Adapted Physical Activity Quarterly</em>, <em>33</em>(1), 33-47. <a href="https://doi.org/10.1123/apaq.2014-0228">https://doi.org/10.1123/apaq.2014-0228</a>
+</div>
+<div id="ref-s05" class="csl-entry">
+Bardid, F., Rudd, J. R., Lenoir, M., Polman, R., &amp; Barnett, L. M. (2015). Cross-cultural comparison of motor competence in children from Australia and Belgium. <em>Frontiers in Psychology</em>, <em>6</em>. <a href="https://doi.org/10.3389/fpsyg.2015.00964">https://doi.org/10.3389/fpsyg.2015.00964</a>
+</div>
+<div id="ref-s40" class="csl-entry">
+Başarır, B., Canlı, U., Şendil, A. M., Alexe, C. I., Tomozei, R. A., Alexe, D. I., &amp; Burchel, L. O. (2025). Effects of coordination-based training on preschool children’s physical fitness, motor competence and inhibition control. <em>BMC Pediatrics</em>, <em>25</em>(1). <a href="https://doi.org/10.1186/s12887-025-05897-x">https://doi.org/10.1186/s12887-025-05897-x</a>
+</div>
+<div id="ref-s53" class="csl-entry">
+Batez, M., Milošević, Ž., Mikulić, I., Sporiš, G., Mačak, D., &amp; Trajković, N. (2021). Relationship between Motor Competence, Physical Fitness, and Academic Achievement in Young School‐Aged Children. <em>BioMed Research International</em>, <em>2021</em>(1). <a href="https://doi.org/10.1155/2021/6631365">https://doi.org/10.1155/2021/6631365</a>
+</div>
+<div id="ref-s52" class="csl-entry">
+Batez, M., Milošević, Ž., Simić, M., &amp; Obradović, J. (2019). Body mass index and motor coordination of boys and girls aged 7 to 9. <em>Facta Universitatis, Series: Physical Education and Sport</em>, <em>17</em>(1), 101-109. <a href="https://doi.org/10.22190/fupes190129012b">https://doi.org/10.22190/fupes190129012b</a>
+</div>
+<div id="ref-s22" class="csl-entry">
+Battaglia, G., Giustino, V., Tabacchi, G., Lanza, M., Schena, F., Biino, V., Giuriato, M., Gallotta, M. C., Guidetti, L., Baldari, C., Gennaro, A., Palma, A., &amp; Bellafiore, M. (2021). Interrelationship Between Age, Gender, and Weight Status on Motor Coordination in Italian Children and Early Adolescents Aged 6–13 Years Old. <em>Frontiers in Pediatrics</em>, <em>9</em>. <a href="https://doi.org/10.3389/fped.2021.738294">https://doi.org/10.3389/fped.2021.738294</a>
+</div>
+<div id="ref-s25" class="csl-entry">
+Biino, V., Giustino, V., Gallotta, M. C., Bellafiore, M., Battaglia, G., Lanza, M., Baldari, C., Giuriato, M., Figlioli, F., Guidetti, L., &amp; Schena, F. (2023). Effects of sports experience on children’s gross motor coordination level. <em>Frontiers in Sports and Active Living</em>, <em>5</em>. <a href="https://doi.org/10.3389/fspor.2023.1310074">https://doi.org/10.3389/fspor.2023.1310074</a>
+</div>
+<div id="ref-s24" class="csl-entry">
+Biino, V., Pellegrini, B., Zoppirolli, C., Lanza, M., Gilli, F., Giuriato, M., &amp; Schena, F. (2023). Gross motor coordination in relation to weight status: a longitudinal study in children and pre-adolescents. <em>Frontiers in Public Health</em>, <em>11</em>. <a href="https://doi.org/10.3389/fpubh.2023.1242712">https://doi.org/10.3389/fpubh.2023.1242712</a>
+</div>
+<div id="ref-s65" class="csl-entry">
+Blomqvist, M., Mononen, K., Tolvanen, A., &amp; Konttinen, N. (2019). Objectively assessed vigorous physical activity and motor coordination are associated in 11‐year old children. <em>Scandinavian Journal of Medicine &amp; Science in Sports</em>, <em>29</em>(10), 1629-1635. <a href="https://doi.org/10.1111/sms.13500">https://doi.org/10.1111/sms.13500</a>
+</div>
+<div id="ref-s38" class="csl-entry">
+Canli, T., Canli, U., Taskin, C., &amp; Aldhahi, M. I. (2023). Motor Coordination in Primary School Students: The Role of Age, Sex, and Physical Activity Participation in Turkey. <em>Children</em>, <em>10</em>(9), 1524. <a href="https://doi.org/10.3390/children10091524">https://doi.org/10.3390/children10091524</a>
+</div>
+<div id="ref-s44" class="csl-entry">
+Chovanová, E. (2018). Differences in motor coordination levels between the Slovak and Portuguese school-aged populations. <em>Physical Activity Review</em>, <em>6</em>, 251-256. <a href="https://doi.org/10.16926/par.2018.06.29">https://doi.org/10.16926/par.2018.06.29</a>
+</div>
+<div id="ref-s67" class="csl-entry">
+Christiansen, K., &amp; Hagen, P. Chr. (2005). <em>Motoriske ferdigheter hos sju- og åtteåringer i 1995 og i 2004</em> (Rapport Nr. 2005:3). Høgskolen i Østfold. <a href="https://hdl.handle.net/11250/147622">https://hdl.handle.net/11250/147622</a>
+</div>
+<div id="ref-s04" class="csl-entry">
+Coppens, E., Bardid, F., Deconinck, F. J. A., Haerens, L., Stodden, D., D’Hondt, E., &amp; Lenoir, M. (2019). Developmental Change in Motor Competence: A Latent Growth Curve Analysis. <em>Frontiers in Physiology</em>, <em>10</em>. <a href="https://doi.org/10.3389/fphys.2019.01273">https://doi.org/10.3389/fphys.2019.01273</a>
+</div>
+<div id="ref-s08" class="csl-entry">
+Coppens, E., Laureys, F., Mostaert, M., D’Hondt, E., Deconinck, F. J. A., &amp; Lenoir, M. (2021). Validation of a Motor Competence Assessment Tool for Children and Adolescents (KTK3+) With Normative Values for 6- to 19-Year-Olds. <em>Frontiers in Physiology</em>, <em>12</em>. <a href="https://doi.org/10.3389/fphys.2021.652952">https://doi.org/10.3389/fphys.2021.652952</a>
+</div>
+<div id="ref-s03" class="csl-entry">
+D’Hondt, E., Deforche, B., Gentier, I., Verstuyf, J., Vaeyens, R., De Bourdeaudhuij, I., Philippaerts, R., &amp; Lenoir, M. (2014). A longitudinal study of gross motor coordination and weight status in children. <em>Obesity</em>, <em>22</em>(6), 1505-1511. <a href="https://doi.org/10.1002/oby.20723">https://doi.org/10.1002/oby.20723</a>
+</div>
+<div id="ref-s10" class="csl-entry">
+<span class="nocase">de Niet, M., Platvoet, S. W. J., Hoeboer, J. J. A. A. M., de Witte, A. M. H., de Vries, S. I., &amp; Pion, J.</span> (2021). Agreement Between the KTK3+ Test and the Athletic Skills Track for Classifying the Fundamental Movement Skills Proficiency of 6- to 12-Year-Old Children. <em>Frontiers in Education</em>, <em>6</em>. <a href="https://doi.org/10.3389/feduc.2021.571018">https://doi.org/10.3389/feduc.2021.571018</a>
+</div>
+<div id="ref-s82" class="csl-entry">
+<span class="nocase">de Niet, M., Wetzels, V. M. A., Pion, J., Faber, I. R., Platvoet, S. W. J., &amp; Elferink-Gemser, M. T.</span> (2022). Primary School Pupils: Unequal GMC Developmental Pathways in a Single School Year. <em>Children</em>, <em>9</em>(7), 964. <a href="https://doi.org/10.3390/children9070964">https://doi.org/10.3390/children9070964</a>
+</div>
+<div id="ref-s35" class="csl-entry">
+Doloma, D., Kambas, A., Aggeloussis, N., &amp; Michalopoulou, M. (2020). A Longitudinal Study for the Relationship between Motor Coordination and Body Mass Index in Primary School Children. <em>International Journal of Instruction</em>, <em>13</em>(3), 511-524. <a href="https://doi.org/10.29333/iji.2020.13335a">https://doi.org/10.29333/iji.2020.13335a</a>
+</div>
+<div id="ref-s14" class="csl-entry">
+Drees. (1998). <em>[Lucrare de diplomă (Diplomarbeit) nepublicată; valoare KTK citată în Bös, K., Worth, A., Opper, E., Oberger, J., &amp; Woll, A. (Ed.). (2009). Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland (Tab. 3). Nomos]</em>.
+</div>
+<div id="ref-s45" class="csl-entry">
+Đurović, M., Stupar, D., Petković, E., Lilić, A., Pelemiš, V., Mijalković, S., &amp; Stamenković, S. (2025). Physical Activity and Sex as Predictors of Motor Development in Serbian Preschoolers. <em>Sports</em>, <em>13</em>(10), 333. <a href="https://doi.org/10.3390/sports13100333">https://doi.org/10.3390/sports13100333</a>
+</div>
+<div id="ref-s71" class="csl-entry">
+Egger, F., Benzing, V., Conzelmann, A., &amp; Schmidt, M. (2019). Boost your brain, while having a break! The effects of long-term cognitively engaging physical activity breaks on children’s executive functions and academic achievement. <em>PLOS ONE</em>, <em>14</em>(3), e0212482. <a href="https://doi.org/10.1371/journal.pone.0212482">https://doi.org/10.1371/journal.pone.0212482</a>
+</div>
+<div id="ref-s74" class="csl-entry">
+Estevan, I., Bardid, F., Utesch, T., Menescardi, C., Barnett, L. M., &amp; Castillo, I. (2021). Examining early adolescents’ motivation for physical education: associations with actual and perceived motor competence. <em>Physical Education and Sport Pedagogy</em>, <em>26</em>(4), 359-374. <a href="https://doi.org/10.1080/17408989.2020.1806995">https://doi.org/10.1080/17408989.2020.1806995</a>
+</div>
+<div id="ref-s21" class="csl-entry">
+Giuriato, M., Biino, V., Bellafiore, M., Battaglia, G., Palma, A., Baldari, C., Guidetti, L., Gallotta, M. C., Schena, F., &amp; Lanza, M. (2021). Gross Motor Coordination: We Have a Problem! A Study With the Körperkoordinations Test für Kinder in Youth (6–13 Years). <em>Frontiers in Pediatrics</em>, <em>9</em>. <a href="https://doi.org/10.3389/fped.2021.785990">https://doi.org/10.3389/fped.2021.785990</a>
+</div>
+<div id="ref-s23" class="csl-entry">
+Giuriato, M., Pugliese, L., Biino, V., Bertinato, L., La Torre, A., &amp; Lovecchio, N. (2019). Association between motor coordination, body mass index, and sports participation in children 6–11&nbsp;years old. <em>Sport Sciences for Health</em>, <em>15</em>(2), 463-468. <a href="https://doi.org/10.1007/s11332-019-00554-0">https://doi.org/10.1007/s11332-019-00554-0</a>
+</div>
+<div id="ref-s26" class="csl-entry">
+Giustino, V., Brusa, J., Cottone, R., Bellafiore, M., Schena, F., &amp; Biino, V. (2026). Impact of COVID-19 restrictions on motor coordination in Italian school-aged children. <em>Frontiers in Sports and Active Living</em>, <em>8</em>. <a href="https://doi.org/10.3389/fspor.2026.1861717">https://doi.org/10.3389/fspor.2026.1861717</a>
+</div>
+<div id="ref-s83" class="csl-entry">
+Graf, C., Koch, B., Klippel, S., Büttner, S., Coburger, S., Christ, H., Lehmacher, W., Bjarnason-Wehrens, B., Platen, P., Hollmann, W., Predel, H.-G., &amp; Dordel, S. (2003). Zusammenhänge zwischen körperlicher Aktivität und Konzentration im Kindesalter – Eingangsergebnisse des CHILT-Projektes. <em>Deutsche Zeitschrift für Sportmedizin</em>, <em>54</em>(9), 242-246.
+</div>
+<div id="ref-s16" class="csl-entry">
+Graf, C., Koch, B., Kretschmann-Kandel, E., Falkowski, G., Christ, H., Coburger, S., Lehmacher, W., Bjarnason-Wehrens, B., Platen, P., Tokarski, W., Predel, H. G., &amp; Dordel, S. (2004). Correlation between BMI, leisure habits and motor abilities in childhood (CHILT-Project). <em>International Journal of Obesity</em>, <em>28</em>(1), 22-26. <a href="https://doi.org/10.1038/sj.ijo.0802428">https://doi.org/10.1038/sj.ijo.0802428</a>
+</div>
+<div id="ref-s77" class="csl-entry">
+Halilaj, B., Gllareva, I., &amp; Rushiti, H. (2025). <em>Statusi i rritjes fizike dhe zhvillimit lëvizor të nxënësve të arsimit fillor në Kosovë: Monografi</em>. Universiteti i Prishtinës „Hasan Prishtina”.
+</div>
+<div id="ref-s19" class="csl-entry">
+Hanssen‐Doose, A., Niessner, C., Oriwol, D., Bös, K., Woll, A., &amp; Worth, A. (2021). Population‐based trends in physical fitness of children and adolescents in Germany, 2003–2017. <em>European Journal of Sport Science</em>, <em>21</em>(8), 1204-1214. <a href="https://doi.org/10.1080/17461391.2020.1793003">https://doi.org/10.1080/17461391.2020.1793003</a>
+</div>
+<div id="ref-s09" class="csl-entry">
+Hoeboer, J., De Vries, S., Krijger-Hombergen, M., Wormhoudt, R., Drent, A., Krabben, K., &amp; Savelsbergh, G. (2016). Validity of an Athletic Skills Track among 6- to 12-year-old children. <em>Journal of Sports Sciences</em>, <em>34</em>(21), 2095-2105. <a href="https://doi.org/10.1080/02640414.2016.1151920">https://doi.org/10.1080/02640414.2016.1151920</a>
+</div>
+<div id="ref-s69" class="csl-entry">
+Jarani, J., Grøntved, A., Muca, F., Spahi, A., Qefalia, D., Ushtelenca, K., Kasa, A., Caporossi, D., &amp; Gallotta, M. C. (2016). Effects of two physical education programmes on health- and skill-related physical fitness of Albanian children. <em>Journal of Sports Sciences</em>, <em>34</em>(1), 35-46. <a href="https://doi.org/10.1080/02640414.2015.1031161">https://doi.org/10.1080/02640414.2015.1031161</a>
+</div>
+<div id="ref-s57" class="csl-entry">
+Jarani, J., &amp; Ushtelenca, K. (2014). Development Coordination Disorder in Children Need for Information in a Transitional Post-Communist Country in Southeastern Europe. <em>Academic Journal of Interdisciplinary Studies</em>, <em>3</em>(4). <a href="https://doi.org/10.5901/ajis.2014.v3n4p459">https://doi.org/10.5901/ajis.2014.v3n4p459</a>
+</div>
+<div id="ref-s37" class="csl-entry">
+Karadeniz, S., Suveren, C., Arslan, Y., Ayyıldız Durhan, T., Ceylan, T., Albay, F., Küçük, H., &amp; Ceylan, L. (2024). Examination of basic motor skills in children and adolescents. <em>Frontiers in Physiology</em>, <em>14</em>. <a href="https://doi.org/10.3389/fphys.2023.1346750">https://doi.org/10.3389/fphys.2023.1346750</a>
+</div>
+<div id="ref-s01" class="csl-entry">
+Kiphard, E. J., &amp; Schilling, F. (1974). <em>Körperkoordinationstest für Kinder: KTK</em>. Beltz Test.
+</div>
+<div id="ref-s18" class="csl-entry">
+Koeppel, M., Eckert, K., &amp; Huber, G. (2022). Trends in gross body coordination and cardiorespiratory fitness—a hierarchical Bayesian Analysis of 35&nbsp;000 2nd Graders. <em>Scandinavian Journal of Medicine &amp; Science in Sports</em>, <em>32</em>(6), 1026-1040. <a href="https://doi.org/10.1111/sms.14146">https://doi.org/10.1111/sms.14146</a>
+</div>
+<div id="ref-s63" class="csl-entry">
+Laukkanen, A., Bardid, F., Lenoir, M., Lopes, V. P., Vasankari, T., Husu, P., &amp; Sääkslahti, A. (2020). Comparison of motor competence in children aged 6‐9&nbsp;years across northern, central, and southern European regions. <em>Scandinavian Journal of Medicine &amp; Science in Sports</em>, <em>30</em>(2), 349-360. <a href="https://doi.org/10.1111/sms.13578">https://doi.org/10.1111/sms.13578</a>
+</div>
+<div id="ref-s62" class="csl-entry">
+Lima, R. A., Bugge, A., Pfeiffer, K. A., &amp; Andersen, L. B. (2017). Tracking of Gross Motor Coordination From Childhood Into Adolescence. <em>Research Quarterly for Exercise and Sport</em>, <em>88</em>(1), 52-59. <a href="https://doi.org/10.1080/02701367.2016.1264566">https://doi.org/10.1080/02701367.2016.1264566</a>
+</div>
+<div id="ref-s32" class="csl-entry">
+Lopes, L. O., Lopes, V. P., Santos, R., &amp; Pereira, B. (2011). Associações entre actividade física, habilidades e coordenação motora em crianças portuguesas. <em>Revista Brasileira de Cineantropometria e Desempenho Humano</em>, <em>13</em>(1), 15-21. <a href="https://doi.org/10.5007/1980-0037.2011v13n1p15">https://doi.org/10.5007/1980-0037.2011v13n1p15</a>
+</div>
+<div id="ref-s31" class="csl-entry">
+Lopes, L., Santos, R., Pereira, B., &amp; Lopes, V. P. (2013). Associations between gross Motor Coordination and Academic Achievement in elementary school children. <em>Human Movement Science</em>, <em>32</em>(1), 9-20. <a href="https://doi.org/10.1016/j.humov.2012.05.005">https://doi.org/10.1016/j.humov.2012.05.005</a>
+</div>
+<div id="ref-s68" class="csl-entry">
+Lopes, V. P., Stodden, D. F., Bianchi, M. M., Maia, J. A. R., &amp; Rodrigues, L. P. (2012). Correlation between BMI and motor coordination in children. <em>Journal of Science and Medicine in Sport</em>, <em>15</em>(1), 38-43. <a href="https://doi.org/10.1016/j.jsams.2011.07.005">https://doi.org/10.1016/j.jsams.2011.07.005</a>
+</div>
+<div id="ref-s27" class="csl-entry">
+Mancini, N., Polito, R., Colecchia, F. P., Colella, D., Messina, G., Grosu, V. T., Messina, A., Mancini, S., Monda, A., Ruberto, M., &amp; Moscatelli, F. (2025). Effectiveness of Multisport Play-Based Practice on Motor Coordination in Children: A Cross-Sectional Study Using the KTK Test. <em>Journal of Functional Morphology and Kinesiology</em>, <em>10</em>(2), 199. <a href="https://doi.org/10.3390/jfmk10020199">https://doi.org/10.3390/jfmk10020199</a>
+</div>
+<div id="ref-s20" class="csl-entry">
+Martin-Diener, E., Wanner, M., Kriemler, S., &amp; Martin, B. W. (2013). Associations of objectively assessed levels of physical activity, aerobic fitness and motor coordination with injury risk in school children aged 7–9 years: a cross-sectional study. <em>BMJ Open</em>, <em>3</em>(8), e003086. <a href="https://doi.org/10.1136/bmjopen-2013-003086">https://doi.org/10.1136/bmjopen-2013-003086</a>
+</div>
+<div id="ref-s29" class="csl-entry">
+Martins, D., Maia, J., Seabra, A., Garganta, R., Lopes, V., Katzmarzyk, P., &amp; Beunen, G. (2010). Correlates of changes in BMI of children from the Azores islands. <em>International Journal of Obesity</em>, <em>34</em>(10), 1487-1493. <a href="https://doi.org/10.1038/ijo.2010.56">https://doi.org/10.1038/ijo.2010.56</a>
+</div>
+<div id="ref-s46" class="csl-entry">
+Milošević, Ž., Peulić, J., Aleksić, A., Bjelica, D., &amp; Katanić, B. (2026). Gender Differences in Motor Competence among Preschool Children: Evidence from the KTK Test. <em>Sport Mont</em>, <em>24</em>(2), 31-36. <a href="https://doi.org/10.26773/smj.260605">https://doi.org/10.26773/smj.260605</a>
+</div>
+<div id="ref-s64" class="csl-entry">
+Mononen, K., Blomqvist, M., &amp; Konttinen, N. (2025). The level of motor coordination is associated with sports club participation in late childhood. <em>Biomedical Human Kinetics</em>, <em>17</em>(1), 57-67. <a href="https://doi.org/10.2478/bhk-2025-0006">https://doi.org/10.2478/bhk-2025-0006</a>
+</div>
+<div id="ref-s34" class="csl-entry">
+Moreno-Rosa, G., López-Gutiérrez, C. J., &amp; Castro-Sánchez, M. (2026). Gross motor coordination, motivation and attitudes towards traffic rules in primary school children: A quasi-experimental pre–post cycling intervention study. <em>European Physical Education Review</em>, <em>32</em>(4), 819-836. <a href="https://doi.org/10.1177/1356336x251414358">https://doi.org/10.1177/1356336x251414358</a>
+</div>
+<div id="ref-s78" class="csl-entry">
+Mungan Ay, S. (2002). <em>İstanbul ilinde 10–13 yaşındaki çocuklarda gelişim ve bedensel kontrolün araştırılması (Beden Koordinasyon Testi)</em> [Teză de doctorat, Marmara Üniversitesi, Sağlık Bilimleri Enstitüsü]. <a href="https://hdl.handle.net/11424/209326">https://hdl.handle.net/11424/209326</a>
+</div>
+<div id="ref-s66" class="csl-entry">
+Niemistö, D., Finni, T., Cantell, M., Korhonen, E., &amp; Sääkslahti, A. (2020). Individual, Family, and Environmental Correlates of Motor Competence in Young Children: Regression Model Analysis of Data Obtained from Two Motor Tests. <em>International Journal of Environmental Research and Public Health</em>, <em>17</em>(7), 2548. <a href="https://doi.org/10.3390/ijerph17072548">https://doi.org/10.3390/ijerph17072548</a>
+</div>
+<div id="ref-s43" class="csl-entry">
+Novotná, T., Ružbarská, I., Leűtterová, D. F., &amp; Kress, J. (2025). Motor competence in primary school children: A comparative study of two assessment methods. <em>Journal of Physical Education and Sport</em>, <em>25</em>(7), 1423-1429. <a href="https://doi.org/10.7752/jpes.2025.07158">https://doi.org/10.7752/jpes.2025.07158</a>
+</div>
+<div id="ref-s60" class="csl-entry">
+Nowak, A. (2016). Cross-cultural adaptation of the Developmental Coordination Disorder Questionnaire (DCDQ’07) for the population of Polish children. <em>Biomedical Human Kinetics</em>, <em>8</em>(1), 17-23. <a href="https://doi.org/10.1515/bhk-2016-0003">https://doi.org/10.1515/bhk-2016-0003</a>
+</div>
+<div id="ref-s61" class="csl-entry">
+Olesen, L. G., Kristensen, P. L., Ried-Larsen, M., Grøntved, A., &amp; Froberg, K. (2014). Physical activity and motor skills in children attending 43 preschools: a cross-sectional study. <em>BMC Pediatrics</em>, <em>14</em>(1). <a href="https://doi.org/10.1186/1471-2431-14-229">https://doi.org/10.1186/1471-2431-14-229</a>
+</div>
+<div id="ref-s36" class="csl-entry">
+Özkara, A. B., &amp; Kalkavan, A. (2018). Çocuk beden koordinasyon testinin ortaokul grubu Türk çocukları için geçerlik ve güvenirlik çalışması. <em>Spormetre</em>, <em>16</em>(4), 1-11.
+</div>
+<div id="ref-s54" class="csl-entry">
+Pelemiš, V., Pavlović, S., Mandić, D., Radaković, M., Branković, D., Živanović, V., Milić, Z., &amp; Bajrić, S. (2024). Differences and Relationship between Body Composition and Motor Coordination in Children Aged 6–7 Years. <em>Sports</em>, <em>12</em>(6), 142. <a href="https://doi.org/10.3390/sports12060142">https://doi.org/10.3390/sports12060142</a>
+</div>
+<div id="ref-s59" class="csl-entry">
+Peqini, E., Naku, B., &amp; Misja, B. (2026). Senso-perceptive abilities and motor coordination in 8-9 year old children: evidence from a school-based study. <em>Sportis. Scientific Journal of School Sport, Physical Education and Psychomotricity</em>, <em>12</em>(5), 1-18. <a href="https://doi.org/10.55040/gddcwy14">https://doi.org/10.55040/gddcwy14</a>
+</div>
+<div id="ref-s30" class="csl-entry">
+Pereira, S., Bastos, F., Santos, C., Maia, J., Tani, G., Robinson, L., &amp; Katzmarzyk, P. (2022). Variation and Predictors of Gross Motor Coordination Development in Azorean Children: A Quantile Regression Approach. <em>International Journal of Environmental Research and Public Health</em>, <em>19</em>(9), 5417. <a href="https://doi.org/10.3390/ijerph19095417">https://doi.org/10.3390/ijerph19095417</a>
+</div>
+<div id="ref-s81" class="csl-entry">
+<span class="nocase">Platvoet, S., Faber, I. R., de Niet, M., Kannekens, R., Pion, J., Elferink-Gemser, M. T., &amp; Visscher, C.</span> (2018). Development of a Tool to Assess Fundamental Movement Skills in Applied Settings. <em>Frontiers in Education</em>, <em>3</em>. <a href="https://doi.org/10.3389/feduc.2018.00075">https://doi.org/10.3389/feduc.2018.00075</a>
+</div>
+<div id="ref-s17" class="csl-entry">
+Prätorius, B., &amp; Milani, T. L. (2004). Motorische Leistungsfähigkeit bei Kindern: Koordinations- und Gleichgewichtsfähigkeit: Untersuchung des Leistungsgefälles zwischen Kindern mit verschiedenen Sozialisationsbedingungen. <em>Deutsche Zeitschrift für Sportmedizin</em>, <em>55</em>(7/8), 172-176.
+</div>
+<div id="ref-s47" class="csl-entry">
+Radanović, D., Marinković, D., Mačak, D., Madić, D. M., Popović, B., &amp; Trajković, N. (2026). Supplementary Gymnastics-Based Program Alongside Preschool Physical Education: A Non-Randomized Controlled Longitudinal Study of Motor Coordination and Physical Fitness. <em>Education Sciences</em>, <em>16</em>(11), 1990. <a href="https://doi.org/10.3390/educsci16111990">https://doi.org/10.3390/educsci16111990</a>
+</div>
+<div id="ref-s33" class="csl-entry">
+Ruiz Pérez, L. M., Gómez García, M., Jiménez Martín, P. J., Ramón Otero, I., &amp; Peñaloza Méndez, R. (2015). ¿Debemos preocuparnos por la coordinación corporal de los escolares de la Educación Secundaria Obligatoria? <em>Pediatría Atención Primaria</em>, <em>17</em>(66), e109-e116. <a href="https://doi.org/10.4321/s1139-76322015000300005">https://doi.org/10.4321/s1139-76322015000300005</a>
+</div>
+<div id="ref-s41" class="csl-entry">
+Ružbarská, I. (2019). Gross motor coordination and physical development in primary school-aged girls and boys. <em>Scientific Review of Physical Culture</em>, <em>9</em>(3), 18-25.
+</div>
+<div id="ref-s42" class="csl-entry">
+Ružbarská, I. (2020). Gross motor coordination in relation to weight status in 7- to 9-year-old children. <em>Acta Gymnica</em>, <em>50</em>(3), 105-112. <a href="https://doi.org/10.5507/ag.2020.016">https://doi.org/10.5507/ag.2020.016</a>
+</div>
+<div id="ref-s56" class="csl-entry">
+Sassu, R., &amp; Mărcuș, O. (2023). Links between Behavioural Self-Regulation, Gross Motor Coordination and Social-Emotional Skills in Preschoolers. <em>Bulletin of the Transilvania University of Braşov. Series VII: Social Sciences • Law</em>, <em>16</em>(2), 161-174. <a href="https://doi.org/10.31926/but.ssl.2023.16.65.2.3">https://doi.org/10.31926/but.ssl.2023.16.65.2.3</a>
+</div>
+<div id="ref-s80" class="csl-entry">
+Schmidt, M., Egger, F., Benzing, V., Jäger, K., Conzelmann, A., Roebers, C. M., &amp; Pesce, C. (2017). Disentangling the relationship between children’s motor ability, executive function and academic achievement. <em>PLOS ONE</em>, <em>12</em>(8), e0182845. <a href="https://doi.org/10.1371/journal.pone.0182845">https://doi.org/10.1371/journal.pone.0182845</a>
+</div>
+<div id="ref-s28" class="csl-entry">
+Scordella, A., Di Sano, S., Aureli, T., Cerratti, P., Verratti, V., Fanò-Illic, G., &amp; Pietrangelo, T. (2015). The role of general dynamic coordination in the handwriting skills of children. <em>Frontiers in Psychology</em>, <em>6</em>. <a href="https://doi.org/10.3389/fpsyg.2015.00580">https://doi.org/10.3389/fpsyg.2015.00580</a>
+</div>
+<div id="ref-s50" class="csl-entry">
+Škrkar, S., Madić, D., &amp; Petrović, M. (2020). Differences in the motor competence of younger school age children. <em>Facta Universitatis, Series: Physical Education and Sport</em>, <em>18</em>(2), 295-303. <a href="https://doi.org/10.22190/fupes200530027s">https://doi.org/10.22190/fupes200530027s</a>
+</div>
+<div id="ref-s79" class="csl-entry">
+Spanou, M., Tambalis, K., Soutos, K., Sotiriou, S., Kambas, A., &amp; Venetsanou, F. (2026). Predicting children’s motor competence: the role of physical fitness and physical activity. <em>Sport Sciences for Health</em>, <em>22</em>(2). <a href="https://doi.org/10.1007/s11332-026-01731-8">https://doi.org/10.1007/s11332-026-01731-8</a>
+</div>
+<div id="ref-s55" class="csl-entry">
+Stanković, D., Horvatin, M., Vlašić, J., Pekas, D., &amp; Trajković, N. (2023). Motor Coordination in Children: A Comparison between Children Engaged in Multisport Activities and Swimming. <em>Sports</em>, <em>11</em>(8), 139. <a href="https://doi.org/10.3390/sports11080139">https://doi.org/10.3390/sports11080139</a>
+</div>
+<div id="ref-s49" class="csl-entry">
+Stojiljković, N., Trajković, N., &amp; Ignjatović, M. (2024). Urban-rural differences in gross motor coordination among 8-year-old children. <em>Facta Universitatis, Series: Physical Education and Sport</em>, <em>22</em>(3), 145-152. <a href="https://doi.org/10.22190/fupes241130014s">https://doi.org/10.22190/fupes241130014s</a>
+</div>
+<div id="ref-s48" class="csl-entry">
+Stojiljković, N., Trajković, N., Rančić, D., Olanescu, M., Suciu, A., &amp; Popa, D. (2024). Relationship between Gross Motor Coordination and Health-Related Fitness in Serbian Preschool Children. <em>Children</em>, <em>11</em>(8), 933. <a href="https://doi.org/10.3390/children11080933">https://doi.org/10.3390/children11080933</a>
+</div>
+<div id="ref-s75" class="csl-entry">
+Stray, N. (2014). <em>Utvikling av motorisk kompetanse fra 1. til 10. klasse hos en gruppe barn og unge. Har foreldrenes utdanning noe å si for barnas motoriske kompetanse?</em> [Lucrare de master, Universitetet i Agder]. <a href="https://hdl.handle.net/11250/223753">https://hdl.handle.net/11250/223753</a>
+</div>
+<div id="ref-s39" class="csl-entry">
+Şendil, A. M., Canlı, U., Bin Sheeha, B., Alkhamees, N. H., Batrakoulis, A., &amp; Al-Mhanna, S. B. (2024). The effects of structured coordinative exercise protocol on physical fitness, motor competence and inhibitory control in preschool children. <em>Scientific Reports</em>, <em>14</em>(1). <a href="https://doi.org/10.1038/s41598-024-79811-3">https://doi.org/10.1038/s41598-024-79811-3</a>
+</div>
+<div id="ref-s73" class="csl-entry">
+Torralba, M. A., Vieira, M. B., Lleixà, T., &amp; Gorla, J. I. (2016). Evaluación de la coordinación motora en educación primaria de Barcelona y provincia / Assessment of Motor Coordination in Primary Education of Barcelona and Province. <em>Revista Internacional de Medicina y Ciencias de la Actividad Física y del Deporte</em>, <em>16</em>(62), 355-371. <a href="https://doi.org/10.15366/rimcafd2016.62.011">https://doi.org/10.15366/rimcafd2016.62.011</a>
+</div>
+<div id="ref-s58" class="csl-entry">
+Ushtelenca, K., Pano, G., Lile, A., &amp; Kushta, E. (2024). Impact of Physical Education Classes on Gross Motor Skills in Elementary School Children. <em>International Journal of Human Movement and Sports Sciences</em>, <em>12</em>(3), 531-537. <a href="https://doi.org/10.13189/saj.2024.120309">https://doi.org/10.13189/saj.2024.120309</a>
+</div>
+<div id="ref-s02" class="csl-entry">
+Vandorpe, B., Vandendriessche, J., Lefevre, J., Pion, J., Vaeyens, R., Matthys, S., Philippaerts, R., &amp; Lenoir, M. (2011). The KörperkoordinationsTest für Kinder: reference values and suitability for 6–12‐year‐old children in Flanders. <em>Scandinavian Journal of Medicine &amp; Science in Sports</em>, <em>21</em>(3), 378-388. <a href="https://doi.org/10.1111/j.1600-0838.2009.01067.x">https://doi.org/10.1111/j.1600-0838.2009.01067.x</a>
+</div>
+<div id="ref-s72" class="csl-entry">
+Walther, C., Gaede, L., Adams, V., Gelbrich, G., Leichtle, A., Erbs, S., Sonnabend, M., Fikenzer, K., Körner, A., Kiess, W., Bruegel, M., Thiery, J., &amp; Schuler, G. (2009). Effect of Increased Exercise in School Children on Physical Fitness and Endothelial Progenitor Cells: A Prospective Randomized Trial. <em>Circulation</em>, <em>120</em>(22), 2251-2259. <a href="https://doi.org/10.1161/circulationaha.109.865808">https://doi.org/10.1161/circulationaha.109.865808</a>
+</div>
+<div id="ref-s11" class="csl-entry">
+Winneke, G., Hrdina, K.-G., &amp; Brockhaus, A. (1982). Neuropsychological studies in children with elevated tooth-lead concentrations: I. Pilot study. <em>International Archives of Occupational and Environmental Health</em>, <em>51</em>(2), 169-183. <a href="https://doi.org/10.1007/bf00378161">https://doi.org/10.1007/bf00378161</a>
+</div>
+<div id="ref-s76" class="csl-entry">
+Yavuz, G., Aktuğ, Z. B., İbiş, S., &amp; Pişkin, N. E. (2026). Investigation of the Relationship Between Motor Skills, Physical Activity Level, and Body Mass Index: A Descriptive Study on Turkish Children. <em>Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi</em>, <em>4</em>(1), 40-48. <a href="https://doi.org/10.70701/makusbd.1857454">https://doi.org/10.70701/makusbd.1857454</a>
+</div>
+<div id="ref-s51" class="csl-entry">
+Шкркар, С., Мадић, Д., Поповић, Б., &amp; Радановић, Д. (2021). Полне разлике у фундаменталним моторичким вештинама деце 10-11 година. <em>Бијељински методички часопис</em>, <em>9</em>, 72-80. <a href="https://doi.org/10.7251/bmc2109072s">https://doi.org/10.7251/bmc2109072s</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>ktk</category>
+  <category>motricitate</category>
+  <category>ro</category>
+  <category>copii</category>
+  <guid>https://ggluca.ro/posts/2026_12_ktk_europa/</guid>
+  <pubDate>Sun, 27 Dec 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://ggluca.ro/posts/2026_12_ktk_europa/harta_ktk.png" medium="image" type="image/png" height="119" width="144"/>
+</item>
 <item>
   <title>Bayes cu R și brms. Nu procesorul e problema…</title>
   <link>https://ggluca.ro/posts/2026-09-brms-benchmark/</link>
@@ -302,7 +638,7 @@ font-style: inherit;">TRUE</span>))</span></code></pre></div></div>
   <category>bayes</category>
   <category>mcmc</category>
   <guid>https://ggluca.ro/posts/2026-09-brms-benchmark/</guid>
-  <pubDate>Sat, 17 Oct 2026 21:00:00 GMT</pubDate>
+  <pubDate>Sat, 17 Oct 2026 22:00:00 GMT</pubDate>
   <media:content url="https://ggluca.ro/posts/2026-09-brms-benchmark/featured.jpg" medium="image" type="image/jpeg" height="134" width="144"/>
 </item>
 </channel>
