@@ -1,0 +1,75 @@
+---
+title: "Coordonarea motrică a copiilor din Europa"
+description: "Valorile publicate ale coeficientului motric (testul KTK) pentru copii din Europa puse pe o hartă. Din păcate, cele mai multe eșantioane oferă valori ale motricității sub normele germane din 1974."
+date: 2026-12-28
+categories: [ktk, motricitate, ro, copii]
+image: harta_ktk.png
+bibliography: referinte.bib
+csl: apa.csl
+nocite: '@*'
+resources:
+  - ktk_europa_date.xlsx
+  - referinte.bib
+  - harta_ktk_mare.png
+language:
+  crossref-fig-title: "Figura"
+  crossref-fig-prefix: "Figura"
+---
+
+```{=html}
+<style>
+.small-refs { font-size: 0.8em; line-height: 1.35; }
+.small-refs .csl-entry { margin-bottom: 0.6em; }
+</style>
+```
+
+## Introducere
+
+Unul dintre cele mai folosite teste pentru măsurarea motricității timpurii este *Körperkoordinationstest für Kinder* (KTK) provenit de pe lineația *Sportpedagogik*-ului german din anii 70 [@s01]. Pentru că e vechi de aproape 50 de ani, și e folosit peste tot în Europa, m-am întrebat cum arată valorile publicate dacă le pun pe toate pe o hartă? Adică o hartă a capacității motrice a copiilor europeni.
+
+## Înainte de toate, ce este KTK-ul
+
+*Körperkoordinationstest für Kinder*, adică „Test de coordonare a corpului pentru copii” evaluează dimensiunea de mișcare denumită control corporal general și este un test de tip standard în diagnosticul motricității. La noi în țară poate fi achiziționat de la [TestCentral](https://testcentral.ro/test/the-body-coordination-test-for-children). Pe scurt, testul are patru subteste, sau probe. Am și găsit un [filmuleț pe youtube](https://www.youtube.com/watch?v=sV2HDz6BAUc) care demonstrează testul.
+
+-   mers cu spatele pe trei bârne, din ce în ce mai înguste;
+-   sărituri într-un picior peste plăci de burete, tot mai ridicate ca înălțime; 
+-   sărituri laterale peste o șipcă, cât mai multe sărituri în 15 secunde;
+-   deplasare laterală cu două plăcuțe de lemn.
+
+Așa cum ne așteptam, scorurile brute nu spun mare lucru singure, pentru că un copil de 10 ani sare oricum mai mult decât unul de 6 și de aceea se transformă, cu tabelele de norme din manual, într-un coeficient motric, pe scurt MQ care e gândit ca un IQ motric, unde 100 este media copiilor de aceeași vârstă din eșantionul de normare, iar abaterea standard este 15. So far so good.
+
+Fiindcă e foarte greu de făcut și în general nu există resurse, eșantionul de normare al KTK înseamnă în continuare copii din Germania de Vest de la începutul anilor '70, când a fost făcut testul, iar ediția din 2007 a manualului păstrează aceleași tabele. Așa că un scor de „100” înseamnă și acum copilul vest-german mediu de acum 50 de ani, și orice comparație ulterioară se face cu el. 
+
+## Ce e pe hartă...
+
+Pe scurt, am căutat studii publicate cu KTK pe copii din Europa (articole, teze, rapoarte) și am găsit 83 de bucăți. Ce intră pe hartă le-am decis așa. Toate cele patru probe, un MQ mediu calculat, să fie copii din populația generală (nu doar sportivi, și fără eșantioane clinice) și așa am rămas cu 31 de eșantioane care apar pe hartă.
+
+În total sunt 33 de puncte cu localitățile de unde au fost colectate eșantioanele, 14 țări, și cam 59.000 de copii (mai mult de jumătate din Kids Aktiv, un proiect al casei de asigurări germane de lângă Heilbronn).
+
+![**Valori ale coeficientului motric în Europa, copii între 5 și 13 ani.** Fiecare punct este un eșantion publicat. Coeficientul motric (MQ) mediu (KTK4, comparat cu normele din 1974). Mărimea punctului crește cu numărul de copii din eșantion. Eșantioanele din mai multe localități sunt puse într-un loc central (de ex. Portugalia 2003–09 la Viseu; Italia, 3 regiuni, la Roma). Vârste medii 5,8–13 ani. Romburi și \*, MQ calculat din mediile brute publicate ale probelor, cu tabelele de norme din 1974 (abatere de \~2 puncte la validare). Cercuri goale, scorarea sau protocolul neclare. Kosovo, un studiu, 7 regiuni (MQ 72–79). Niciun eșantion nu este reprezentativ la nivel național.](harta_ktk.png){#fig-harta .lightbox fig-alt="Hartă a Europei cu 33 de puncte colorate după coeficientul motric mediu, de la verde-deschis pentru 75 la mov-închis pentru 105. Cele mai multe puncte au valori între 78 și 96. Valori de 100 sau mai mari apar doar în Finlanda (101), la Berna (105), într-un eșantion din Flandra (106), la Leipzig (109) și în zona Heilbronn (100, valoare convertită). Cele mai mici valori sunt în Kosovo și la Užice (75), Tirana (78), Madrid și Kovilj (79)."}
+
+```{=html}
+<script>
+// pop-up: open the high-res map instead of the page image
+document.querySelectorAll('a.lightbox[href$="harta_ktk.png"]').forEach(a => a.href = a.href.replace(/harta_ktk\.png$/, 'harta_ktk_mare.png'));
+</script>
+```
+
+## Pe final...
+
+După cum vedeți, cele mai multe eșantioane publicate oferă valori sub norma germană din 1974 (@fig-harta) pt că din cele 31 de eșantioane cu MQ, 27 au media sub 100. Mediana este 90, iar valorile merg de la 75 în Kosovo [@s77] până la 109 la Leipzig [@s72]. Peste 100 mai sunt doar cei din Finlanda [@s64], eșantionul din Berna [@s71] și un eșantion din Flandra [@s07]. Aș atrage totuși scurt atenția că din aceste date nu pot trage concluzia că „copiii de azi sunt cu 10 puncte mai slabi ca cei de pe vremuri”, ci mai degrabă că „eșantioanele pe care cineva le-a măsurat și le-a publicat stau, în majoritate, sub copilul vest-german mediu din 1974”. Indiferent, datele dau de gândit. 
+
+Printre cele 83 de studii am găsit unul singur din România (yey) [@s56]: 120 de preșcolari din trei grădinițe din centrul țării. Articolul ne dă doar suma scorurilor brute, fără MQ, așa că nu a putut intra pe hartă. Un eșantion românesc cu MQ publicat nu am găsit din păcate.
+
+## Date și surse
+
+Toate datele sunt într-un fișier Excel, [ktk_europa_date.xlsx](ktk_europa_date.xlsx). Acolo găsiți cele 83 de studii, cele 33 de eșantioane de pe hartă, valorile extrase și conversiile.
+
+Referințele în format BibTeX: [referinte.bib](referinte.bib).
+
+::: {.callout-note collapse="true"}
+## Toate cele 83 de studii găsite
+
+::: {#refs .small-refs}
+:::
+:::
